@@ -1,0 +1,2 @@
+[console_scripts]
+job-source-agent = src.main:cli
